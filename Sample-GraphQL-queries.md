@@ -129,3 +129,41 @@ query {
   }
 }
 ```
+# Document (Publication) Search
+
+```graphql
+query {
+  documentsFacetedSearch(
+    facets: [{field:"type"}, {field: "numberOfPages"}],
+    filters: [{field: "type", value:"Article"}],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"title"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      id
+      title
+      type
+      numberOfPages
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
+    }
+  }
+}
+```
