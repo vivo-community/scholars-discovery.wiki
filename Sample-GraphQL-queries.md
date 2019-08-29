@@ -88,7 +88,7 @@
 
 # Person Search
 
-graphql```
+```graphql
 query {
   personsFacetedSearch(
     facets: [{field: "keywords"},
