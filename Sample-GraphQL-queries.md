@@ -1,5 +1,6 @@
 **NOTE** assuming OpenVivo data has been imported into Solr index
 
+# Person
 ```graphql
 {
   # Mike Conlon's OpenVivo data graphql query:
@@ -80,6 +81,50 @@
     }
     publications {
       label
+    }
+  }
+}
+```
+
+# Person Search
+
+graphql```
+query {
+  personsFacetedSearch(
+    facets: [{field: "keywords"},
+      {field: "researchAreas"},
+      {field: "selectedPublicationVenue"},
+      {field: "selectedPublicationPublisher"},
+      {field: "positions"}
+    ],
+    filters: [],
+    paging: { pageSize:100, pageNumber: 0,
+        sort:{ 
+          orders: [{direction: ASC, property:"name"}]
+        }  
+    },
+    query: "*",
+  ) {
+    content {
+      id
+      keywords
+      name
+      type
+    }
+    page {
+      totalPages
+      number
+      size
+      totalElements
+    }
+    facets {
+      field
+      entries {
+        content { 
+          value
+          count 
+        }
+      }
     }
   }
 }
