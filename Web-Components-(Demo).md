@@ -1,4 +1,4 @@
-Embedded Example [https://vivo-scholars-scholars.cloud.duke.edu/embed_demo.html]
+[Embedded Example] (https://vivo-scholars-scholars.cloud.duke.edu/embed_demo.html)
 
 ```html
 <html>
@@ -14,7 +14,7 @@ Embedded Example [https://vivo-scholars-scholars.cloud.duke.edu/embed_demo.html]
 ```
 
 
-Embedded Publication List (with custom styling) [https://vivo-scholars-scholars.cloud.duke.edu/pages/about]:
+[Embedded Publication List (with custom styling)] (https://vivo-scholars-scholars.cloud.duke.edu/pages/about):
 
 ```html
 <p>NOTE: custom styling</p>
@@ -39,7 +39,7 @@ Embedded Publication List (with custom styling) [https://vivo-scholars-scholars.
 </vivo-embedded-publication-list>
 ```
 
-Within site Page [https://vivo-scholars-scholars.cloud.duke.edu/entities/person/orcid0000-0002-1304-8447]
+[Within site Page] (https://vivo-scholars-scholars.cloud.duke.edu/entities/person/orcid0000-0002-1304-8447)
 (Research tab)
 
 ```html
