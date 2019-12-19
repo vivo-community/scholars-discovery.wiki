@@ -1,10 +1,10 @@
-**NOTE** assuming OpenVivo data has been imported into Solr index
+**NOTE** Data from VIVO test site at https://vstf-vivo.cloud.duke.edu/
 
 # Person
 ```graphql
 {
   # Mike Conlon's OpenVivo data graphql query:
-  person(id: "orcid0000-0002-1304-8447") {
+  person(id: "n7612") {
     id
     geographicLocation
     modTime
