@@ -90,7 +90,7 @@
 
 ```graphql
 query {
-  personsFacetedSearch(
+  people(
     facets: [{field: "keywords"},
       {field: "researchAreas"},
       {field: "selectedPublicationVenue"},
